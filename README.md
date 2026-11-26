@@ -210,21 +210,17 @@ This represents our current annotation approach; **alternative region-to-gene as
 ##### 3xAmp vs 1xAmp
 
 ![](figures/3xAmp_1xAmp_volcano_annotated.png?v=1) 
-[click here for full list of annotated significant  3xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/1SegpfMxgroVsmVbqVqLy7K9hmB0wNabDq8jmlaRP48Y/edit?usp=sharing) 
+[click here for full list of annotated significant  3xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/1Sygd-KecEyi1Gsu19NwCwKusTFNli2jn-X65WDcRMs4/edit?usp=sharing)
 
 ##### 5xAmp vs 1xAmp 
 ![](figures/5xAmp_1xAmp_volcano_annotated.png?v=1)
 
-[click here for full list of annotated significant  5xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/1A455BDEabNjRHyI3AWueVykz6jaaHqeDcAxdOwUgCRU/edit?usp=sharing) 
+[click here for full list of annotated significant  5xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/10j_w04uvZLZUZiP7_dU2uB9OL9K53YAz1etgM6FiSmc/edit?usp=sharing) 
 
 #### 5xAmp vs 3xAmp 
 ![](figures/5xAmp_3xAmp_volcano_annotated.png?v=1)
 
-[click here for full list of annotated significant  5xAmp vs Control](https://docs.google.com/spreadsheets/d/1Q0sx-n__Qs15Vokoe4TY2sds9Pd4-b1JngA-nthDp1c/edit?usp=sharing) 
-
-
-
-[click here for full list of annotated significant  3XAmp vs Control](https://docs.google.com/spreadsheets/d/1WsOZu06_qlL-gwh_SGXdXy9iwrf7f7uQacFHRugWVz8/edit?usp=sharing) 
+[click here for full list of annotated significant  5xAmp vs 3xAmp](https://docs.google.com/spreadsheets/d/1pAZQfDQq3IrtcV3kEiABEGQdn-FWKrScRaqyob3LCVU/edit?usp=sharing) 
 
 
 ## 2. Peak-Based Differential Accessibility Analysis and Annotation 
