@@ -208,39 +208,29 @@ This represents our current annotation approach; **alternative region-to-gene as
 
 
 ##### 3xAmp vs 1xAmp
-
-![](figures/3xAmp_1xAmp_volcano_annotated.png?v=1) 
-[click here for full list of annotated significant  3xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/1Sygd-KecEyi1Gsu19NwCwKusTFNli2jn-X65WDcRMs4/edit?usp=sharing)
-
 ##### 5xAmp vs 1xAmp 
-![](figures/5xAmp_1xAmp_volcano_annotated.png?v=1)
-
-[click here for full list of annotated significant  5xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/10j_w04uvZLZUZiP7_dU2uB9OL9K53YAz1etgM6FiSmc/edit?usp=sharing) 
-
 #### 5xAmp vs 3xAmp 
-![](figures/5xAmp_3xAmp_volcano_annotated.png?v=1)
-
-[click here for full list of annotated significant  5xAmp vs 3xAmp](https://docs.google.com/spreadsheets/d/1pAZQfDQq3IrtcV3kEiABEGQdn-FWKrScRaqyob3LCVU/edit?usp=sharing) 
 
 
 ## 2. Peak-Based Differential Accessibility Analysis and Annotation 
 
 For differential peak analysis, chromatin-accessibility peaks were first identified independently in each sample using **MACS3**. The sample-specific peak sets were then merged to generate a common peak set across samples. A peak-by-cell accessibility matrix was constructed from this common peak set and used for pairwise differential testing between the selected groups. Peaks with an **absolute log2 fold-change > 0.5** and an **adjusted p-value < 0.05** were considered significant differential peaks. Both peaks with increased accessibility and peaks with decreased accessibility between the two groups were retained.
 
+##### 3xAmp vs 1xAmp
 
-#### 3xAmp vs 1xAmp
+![](figures/3xAmp_1xAmp_volcano_annotated.png?v=1)
+[click here for full list of annotated significant  3xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/1Sygd-KecEyi1Gsu19NwCwKusTFNli2jn-X65WDcRMs4/edit?usp=sharing)
 
-##### ⚡⚡⚡ Note: Nothing has an absolute log2 fold-change greater than 0.5. We may need to consider lowering the cutoff here.
+##### 5xAmp vs 1xAmp 
+![](figures/5xAmp_1xAmp_volcano_annotated.png?v=1)
 
-<img src="figures/3xAmp_1xAmp_volcano.png" width="45%" /><img src="figures/3xAmp_1xAmp_volcano_annotated.png" width="45%" />
+[click here for full list of annotated significant  5xAmp vs 1xAmp](https://docs.google.com/spreadsheets/d/10j_w04uvZLZUZiP7_dU2uB9OL9K53YAz1etgM6FiSmc/edit?usp=sharing)
 
-[Click here to download all peaks -no significant- 3xAmp vs 1xAmp annotated peaks](https://docs.google.com/spreadsheets/d/1Gqf8tI94cXP0SiTNdQ0BKnHMWd-Fto2ZIstM3mZkjMI/edit?usp=sharing) 
+#### 5xAmp vs 3xAmp 
+![](figures/5xAmp_3xAmp_volcano_annotated.png?v=1)
 
-#### 5xAmp vs 1xAmp 
+[click here for full list of annotated significant  5xAmp vs 3xAmp](https://docs.google.com/spreadsheets/d/1pAZQfDQq3IrtcV3kEiABEGQdn-FWKrScRaqyob3LCVU/edit?usp=sharing)
 
-<img src="figures/5xAmp_1xAmp_volcano.png" width="45%" /><img src="figures/5xAmp_1xAmp_volcano_annotated.png" width="45%" />
-
-[Click here to download significant 5xAmp vs 1xAmp annotated peaks](https://docs.google.com/spreadsheets/d/1zYZ4Vowub6YLh8n1-cGsKEbqN3hgL75wTdohmjGnYgk/edit?usp=sharing)
 
 **More comparisons is running** 
 
