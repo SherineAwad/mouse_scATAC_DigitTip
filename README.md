@@ -214,7 +214,7 @@ This represents our current annotation approach; **alternative region-to-gene as
 
 ## 2. Peak-Based Differential Accessibility Analysis and Annotation 
 
-For differential peak analysis, chromatin-accessibility peaks were first identified independently in each sample using **MACS3**. The sample-specific peak sets were then merged to generate a common peak set across samples. A peak-by-cell accessibility matrix was constructed from this common peak set and used for pairwise differential testing between the selected groups. Peaks with an **absolute log2 fold-change > 0.5** and an **adjusted p-value < 0.05** were considered significant differential peaks. Both peaks with increased accessibility and peaks with decreased accessibility between the two groups were retained.
+For differential peak analysis, chromatin-accessibility peaks were first identified independently in each sample using **MACS3**. The sample-specific peak sets were then merged to generate a common peak set across samples. A peak-by-cell accessibility matrix was constructed from this common peak set and used for pairwise differential testing between the selected groups. Peaks with an **absolute log2 fold-change > 0.0** and an **adjusted p-value < 0.05** were considered significant differential peaks. Both peaks with increased accessibility and peaks with decreased accessibility between the two groups were retained.
 
 ##### 3xAmp vs 1xAmp
 
@@ -572,7 +572,7 @@ For visualisation, we selected the two largest CCAN modules, based on the number
 
 To investigate how co-accessibility networks changed between conditions, we compared the links identified in each condition.
 
-A co-accessibility score threshold of 0.5 was applied to define the links included in the comparison. Genomic region pairs were matched between conditions, irrespective of the order in which the two regions appeared in the original output.
+A co-accessibility score threshold of 0.0 was applied to define the links included in the comparison. Genomic region pairs were matched between conditions, irrespective of the order in which the two regions appeared in the original output.
 
 Links were then classified into three categories:
 
